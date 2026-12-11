@@ -1,22 +1,22 @@
 # Findings（資料から集めた知見の候補）
 
 作成：2026-12-10。対象：`Papers/` の PDF 10 本と `Sites.md` の URL 8 件。優先順位は **4位（参考程度）**。
-**状態が「未確認」のものは、まだどの Skill にも反映していない。** 採用するものの ID を選んでもらい、その ID だけを要約と出典つきで Skill に追記する。
+状態は各行の末尾。**「採用済み」だけが Skill に反映済み**（AI-research-kit `docs/references/writing-library-findings.md` と `empirical-se-checklist.md`）。 採用するものの ID を選んでもらい、その ID だけを要約と出典つきで Skill に追記する。
 詳細な読解メモ（作業用、git 外）：`/work/tatsuya-shi/00_Research/Others/findings_work/{A_papers,B_cover_slides,C_usenix_intro}.md`
 
 ## 1. 採用候補（新規で、実証 SE に当てはまりそうなもの）
 
 | ID | 知見（要約） | 出典 | 一致度 | 反映先の候補 | 既存規則との関係 | 状態 |
 |---|---|---|---|---|---|---|
-| F-01 | 先行研究を引くとき、対象・設定・規模の条件を一言添えて評価する（「X社の2リポジトリで調べた Smith は〜」）。条件なしの要約は記述止まり | Akintobi & Ridwan, Literature Review の例 | 1資料 | `sdlab-paper-style` の Related Work、`paper-self-review` | 新規（細部）。SDLab は著者名を主語に数値を添える型で、近い。矛盾なし | 未確認 |
-| F-02 | RQ を primary / secondary に分け、各目的の動詞は1つにし、問いが記述的（量を測る）か分析的（仮説を検定する）かを明示する | Ghosh & Gogoi, Introduction | 1資料（動詞1つは既存） | `paper-60qa`（RQ の項）、`empirical-se-checklist` | 新規（細部）。例文は臨床なので SE に読み替える | 未確認 |
-| F-03 | Discussion では先行研究を、支持・反論の根拠だけでなく、新しい考えを持ち込むためにも使う | Nor, Discussion | 1資料 | `paper-self-review`（Implications） | 新規（細部）。文献を増やすと長文化しやすい。1段落1主張を守る | 未確認 |
-| F-04 | カバーレターは、誌の読者層の広さに合わせて語る（総合誌は複数分野への影響、専門誌は焦点）。誌ごとに書き直す | ThinkSCIENCE §4、Wordvice | 2/2（取得できた2件） | `cover-letter` | 新規（Skill は Aims & Scope への対応のみ）。商用ブログ。一般論として採用 | 未確認 |
-| F-05 | カバーレターに、当該誌との過去のやり取り（編集者への事前相談、学会での発表・議論）の有無を書く | ThinkSCIENCE §5、Wordvice | 2/2 | `cover-letter` | 新規。TSE/TOSEM が要求する根拠は未確認。誌の規定を優先し、任意項目として | 未確認 |
-| F-06 | 研究背景に引く文献は、直近 5〜10 年を中心にして、最新の状況を知っていることを示す | Paperpal Step 1 | 1資料 | `paper-self-review`、`sdlab-paper-style`（Related Work） | 新規。数値（5〜10 年）は根拠が弱い。古典や理論は例外。「最新の状況を示す」という方向だけ採用 | 未確認 |
-| F-07 | 選んだ手法・設計について、後から振り返って「うまくいったが、理由は想定と違った」ことも開示する | USENIX（Choices） | 1資料（選択理由と代替案は既存） | `paper-self-review`（Discussion / Threats） | 一部新規。「試行錯誤の時系列を書かない」（結果節の規則）とは別層。Discussion で使う | 未確認 |
-| F-08 | 実装、データが実在することと、その規模を最初に明示する。ツール論文は使った結果と具体的な観察で示す | USENIX（Reality） | 1資料 | `empirical-se-checklist` | 新規。実証研究では「データが実在し、規模が分かる」に読み替え。価値は小さい | 未確認 |
-| F-09 | 投稿規定の必須声明が欠けると、研究の質と無関係に desk reject になりうる。編集者は指示への従順さも見る | Wordvice | 1資料 | `cover-letter`（「最優先は投稿規定」の理由づけ） | 新規（理由づけのみ）。「自動的に reject」は根拠なしの断定なので除く。商用ブログ | 未確認 |
+| F-01 | 先行研究を引くとき、対象・設定・規模の条件を一言添えて評価する（「X社の2リポジトリで調べた Smith は〜」）。条件なしの要約は記述止まり | Akintobi & Ridwan, Literature Review の例 | 1資料 | `sdlab-paper-style` の Related Work、`paper-self-review` | 新規（細部）。SDLab は著者名を主語に数値を添える型で、近い。矛盾なし | **採用済み（2026-12-11 反映）** |
+| F-02 | RQ を primary / secondary に分け、各目的の動詞は1つにし、問いが記述的（量を測る）か分析的（仮説を検定する）かを明示する | Ghosh & Gogoi, Introduction | 1資料（動詞1つは既存） | `paper-60qa`（RQ の項）、`empirical-se-checklist` | 新規（細部）。例文は臨床なので SE に読み替える | 見送り（2026-12-11 ユーザー判断） |
+| F-03 | Discussion では先行研究を、支持・反論の根拠だけでなく、新しい考えを持ち込むためにも使う | Nor, Discussion | 1資料 | `paper-self-review`（Implications） | 新規（細部）。文献を増やすと長文化しやすい。1段落1主張を守る | **採用済み（2026-12-11 反映）** |
+| F-04 | カバーレターは、誌の読者層の広さに合わせて語る（総合誌は複数分野への影響、専門誌は焦点）。誌ごとに書き直す | ThinkSCIENCE §4、Wordvice | 2/2（取得できた2件） | `cover-letter` | 新規（Skill は Aims & Scope への対応のみ）。商用ブログ。一般論として採用 | 見送り（2026-12-11 ユーザー判断） |
+| F-05 | カバーレターに、当該誌との過去のやり取り（編集者への事前相談、学会での発表・議論）の有無を書く | ThinkSCIENCE §5、Wordvice | 2/2 | `cover-letter` | 新規。TSE/TOSEM が要求する根拠は未確認。誌の規定を優先し、任意項目として | 見送り（2026-12-11 ユーザー判断） |
+| F-06 | 研究背景に引く文献は、直近 5〜10 年を中心にして、最新の状況を知っていることを示す | Paperpal Step 1 | 1資料 | `paper-self-review`、`sdlab-paper-style`（Related Work） | 新規。数値（5〜10 年）は根拠が弱い。古典や理論は例外。「最新の状況を示す」という方向だけ採用 | 不要（AI が読み込む文献は最近のものが多いため。2026-12-11） |
+| F-07 | 選んだ手法・設計について、後から振り返って「うまくいったが、理由は想定と違った」ことも開示する | USENIX（Choices） | 1資料（選択理由と代替案は既存） | `paper-self-review`（Discussion / Threats） | 一部新規。「試行錯誤の時系列を書かない」（結果節の規則）とは別層。Discussion で使う | 見送り（2026-12-11 ユーザー判断） |
+| F-08 | 実装、データが実在することと、その規模を最初に明示する。ツール論文は使った結果と具体的な観察で示す | USENIX（Reality） | 1資料 | `empirical-se-checklist` | 新規。実証研究では「データが実在し、規模が分かる」に読み替え。価値は小さい | **採用済み（2026-12-11 反映）** |
+| F-09 | 投稿規定の必須声明が欠けると、研究の質と無関係に desk reject になりうる。編集者は指示への従順さも見る | Wordvice | 1資料 | `cover-letter`（「最優先は投稿規定」の理由づけ） | 新規（理由づけのみ）。「自動的に reject」は根拠なしの断定なので除く。商用ブログ | 見送り（2026-12-11 ユーザー判断） |
 
 ## 2. 見送り候補（衝突、または価値が低い）
 
